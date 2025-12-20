@@ -3,9 +3,9 @@
 #include "uln2003.h"
 void main(void) {
 
-  // led_init();
+  led_init();
   
-  // sw_init();
+  sw_init();
 
-  uln2003_init();
+  // uln2003_init();
 }
