@@ -6,6 +6,6 @@
 #define LED2 P1_1
 #define LED3 P1_0
 
-void led_out(void);
+void led_init(void);
 
 #endif
